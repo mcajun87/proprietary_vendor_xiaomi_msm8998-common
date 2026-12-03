@@ -9,7 +9,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: sync-xiaomi-msm8998-devs-proprietary-vendor-xiaomi-msm8998-common
+  group: sync-proprietary-vendor-xiaomi-msm8998-common
   cancel-in-progress: false
 
 jobs:
